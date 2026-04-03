@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "speciality": "Dentist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MD in Dental",
+    "about": "Experienced dentist with modern treatment methods.",
+    "experience": 5,
+    "available": true,
+    "fee": 100,
+    "icon": "fa-solid fa-teeth"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Smith",
+    "speciality": "Cardiologist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MD Cardiology",
+    "about": "Heart specialist with 10+ years experience.",
+    "experience": 10,
+    "available": true,
+    "fee": 200,
+    "icon": "fa-solid fa-heart"
+  },
+  {
+    "id": 3,
+    "name": "David Miller",
+    "speciality": "Neurologist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MD Neurology",
+    "about": "Specialist in brain and nervous system disorders.",
+    "experience": 8,
+    "available": true,
+    "fee": 250,
+    "icon": "fa-solid fa-brain"
+  },
+  {
+    "id": 4,
+    "name": "Emma Watson",
+    "speciality": "Dermatologist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MD Dermatology",
+    "about": "Expert in skin care and cosmetic treatments.",
+    "experience": 6,
+    "available": true,
+    "fee": 150,
+    "icon": "fa-solid fa-user"
+  },
+  {
+    "id": 5,
+    "name": "Michael Brown",
+    "speciality": "Orthopedic",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MS Orthopedics",
+    "about": "Specialist in bone and joint treatments.",
+    "experience": 12,
+    "available": true,
+    "fee": 300,
+    "icon": "fa-solid fa-bone"
+  },
+  {
+    "id": 6,
+    "name": "Sophia Johnson",
+    "speciality": "Gynecologist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MD Gynecology",
+    "about": "Women’s health specialist with modern care techniques.",
+    "experience": 9,
+    "available": true,
+    "fee": 220,
+    "icon": "fa-solid fa-user-doctor"
+  },
+  {
+    "id": 7,
+    "name": "William Davis",
+    "speciality": "Pediatrician",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MD Pediatrics",
+    "about": "Child care expert ensuring healthy growth.",
+    "experience": 7,
+    "available": true,
+    "fee": 180,
+    "icon": "fa-solid fa-child"
+  },
+  {
+    "id": 8,
+    "name": "Olivia Wilson",
+    "speciality": "ENT Specialist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MS ENT",
+    "about": "Expert in ear, nose, and throat treatments.",
+    "experience": 6,
+    "available": false,
+    "fee": 160,
+    "icon": "fa-solid fa-ear-listen"
+  },
+  {
+    "id": 9,
+    "name": "James Anderson",
+    "speciality": "General Physician",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS",
+    "about": "Provides general medical consultation and diagnosis.",
+    "experience": 11,
+    "available": true,
+    "fee": 120,
+    "icon": "fa-solid fa-stethoscope"
+  },
+  {
+    "id": 10,
+    "name": "Isabella Thomas",
+    "speciality": "Psychiatrist",
+    "pic": "https://static.thenounproject.com/png/1743561-200.png",
+    "degree": "MBBS, MD Psychiatry",
+    "about": "Mental health specialist helping with stress and disorders.",
+    "experience": 8,
+    "available": true,
+    "fee": 200,
+    "icon": "fa-solid fa-brain"
+  }
+]
